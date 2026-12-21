@@ -39,8 +39,6 @@ int fill(int x, int y)
         + fill(x - 1, y)
         + fill(x + 1, y);
 }
-    return 0;
-}
 
 int main(void)
 {
